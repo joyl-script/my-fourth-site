@@ -1,0 +1,130 @@
+@use '../function' as *;
+
+.company {
+  margin-top: rem(96px);
+
+  &__container {
+    display: grid;
+    gap: rem(39px);
+
+    @media (max-width: 767px) {
+      gap: rem(27px);
+    }
+  }
+
+  &__desc {
+font-family: var(--font-family);
+font-weight: 300;
+font-size: rem(38px);
+line-height: 160%;
+color: #1a1a1a;
+
+@media (max-width: 767px) {
+  font-size: rem(23px);
+}
+
+  }
+
+&__form {
+display: flex;
+gap: rem(50px);
+
+@media (max-width: 1440px) {
+  flex-direction: column;
+  align-items: center;
+}
+@media (max-width: 767px) {
+  gap: rem(27px);
+}
+  
+  }
+}
+
+.text {
+
+box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+background: #fff;
+
+border: 1px solid #b1b1b1;
+border-radius: rem(16px);
+padding: rem(20px) rem(50px);
+
+@media (max-width: 767px) {
+  padding: rem(16px) rem(15px);
+}
+
+
+&__desc {
+font-family: var(--second-family);
+font-weight: 400;
+font-size: rem(18px);
+line-height: 160%;
+color: #254f58;
+
+text-align: left;
+overflow-wrap: break-word;
+white-space: pre-wrap;
+
+}
+
+&__img {
+
+  @media (max-width: 767px) {
+    max-width: rem(300px);
+  }
+}
+
+}
+
+.description {
+  display: flex;
+  align-items: center;
+
+  @media (max-width: 1440px) {
+  flex-direction: column-reverse;
+  align-items: center;
+}
+  @media (max-width: 767px) {
+  gap: rem(27px);
+}
+
+  &__img {
+    max-width: rem(800px);
+
+    @media (max-width:1023px) {
+      max-width: rem(640px);
+    }
+
+    @media (max-width:767px) {
+      max-width: rem(300px);
+    }
+  }
+  
+  &__content {
+  border: 1px solid #f3f4f6;
+  border-radius: rem(16px);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  background: #efefef;
+  padding: rem(43px) rem(51px);
+  display: grid;
+  gap: rem(20px);
+
+  @media (max-width: 767px) {
+    padding: rem(23px) rem(15px);
+  }
+  
+  .content__desc {
+    font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: #254f58;
+  }
+  
+  .content__block {
+    display: flex;
+    align-items: baseline;
+    gap: rem(9px);
+  }
+  }
+}

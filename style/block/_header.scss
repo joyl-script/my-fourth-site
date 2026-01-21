@@ -1,0 +1,176 @@
+@use '../function' as *;
+
+
+
+.header{
+padding: rem(18px) 0;
+box-shadow: 2px 0 10px 0 rgba(0, 0, 0, 0.1);
+background: #fff;
+
+
+&__container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+@media (max-width: 767px) {
+justify-content: space-between;
+}
+}
+}
+
+.overlay {
+display: flex;
+gap: rem(20px);
+
+
+  @media (max-width: 767px) {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: rem(16px);
+  gap: rem(16px);
+  align-items: center;
+  transform: translateX(100%);
+top: rem(75px);
+background-color: white;
+padding: rem(45px);
+box-shadow: 2px 0 10px 0 rgba(0, 0, 0, 0.1);
+border-radius: rem(8px);
+
+}
+
+&.is-active {
+  transform: translateX(0);
+}
+}
+.container {
+max-width: rem(1690px);
+padding: 0 rem(15px);
+margin: 0 auto;
+
+}
+
+.logo{
+@media (max-width: 1440px) {
+    width: rem(170px);
+  height: rem(35px);
+}
+@media (max-width: 1023px) {
+    width: rem(149px);
+  height: rem(38px);
+}
+}
+
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: rem(38px);
+  
+@media (max-width: 1023px){
+gap: rem(16px);
+}
+
+
+
+&__btn {
+  display: flex;
+  gap: rem(8px);
+  align-items: flex-end;
+  
+  padding: rem(7px) rem(10px);
+  font-family: var(--font-family);
+  font-weight: 400;
+  text-align: center;
+  color: #fff;
+
+  @media (max-width: 1440px){
+  padding: 0.3rem 0.4rem;
+  align-items: center;
+
+  }
+
+  @media (max-width: 1023px){
+    display: none;
+  }
+  }
+  
+  &__list {
+    display: flex;
+    gap: rem(38px);
+
+@media (max-width: 1440px){
+gap: rem(24px);
+}
+
+@media (max-width: 1023px){
+gap: rem(8px);
+}
+@media (max-width: 767px){
+gap: rem(16px);
+flex-direction: column;
+}
+  }
+
+font-family: var(--font-family);
+font-weight: 400;
+text-align: center;
+color: #1a1a1a;
+
+}
+
+
+
+.colection {
+  display: flex;
+  align-items: center;
+  gap: rem(46px);
+
+  @media (max-width: 1440px){
+gap: rem(16px);
+}
+
+
+  &__btn2 {
+    padding: rem(16px) rem(32px);
+    
+font-family: var(--font-family);
+font-weight: 500;
+text-align: center;
+color: #fff;
+
+@media (max-width: 1440px){
+padding: rem(9px) rem(16px);
+font-size: rem(14px);
+}
+  }
+.info {
+  display: grid;
+  gap: rem(5px);
+
+  &__desc {
+font-family: var(--font-family);
+font-weight: 400;
+color: #666;
+
+@media (max-width: 1440px){
+font-size: 14px;
+display: none;
+}
+  }
+}
+
+}
+
+.coz {
+  display: flex;
+  align-items: center;
+  gap: rem(18px);
+
+  @media (max-width: 1440px){
+display: none;
+}
+}

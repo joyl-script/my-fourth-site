@@ -1,0 +1,34 @@
+.hover {
+  transition: color 0.2s;
+  &:hover {
+    color: #254F58;
+  }
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+
+}
+
+main {
+  flex: 1 0 auto;
+
+}
+
+img {
+  object-fit:contain;
+}
+
+.img {
+  object-fit: contain;
+}
+.panel-img  {
+  max-width: 209px;
+}
+
+

@@ -1,0 +1,26 @@
+@use '../function' as *;
+
+.button {
+border-radius: rem(8px);
+background-color: #254F58;
+}
+
+.burger {
+padding: rem(8px) rem(5px);
+display: none;
+position: relative;
+z-index: 0;
+
+@media (max-width: 767px){
+display: block;
+
+}
+
+}
+
+.big__button {
+  transition: all 0.3s ease;
+  &:hover {
+    transform: scale(1.1);
+  }
+}
